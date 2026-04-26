@@ -23,8 +23,7 @@ The default configuration uses the `base` model for a good balance of speed and 
 > You can use other models like `small` or `medium` by downloading them from the same Hugging Face repository and updating the `model_path` in `src/whisper.rs`.
 
 ### 2. Silero VAD Model (`silero_vad.onnx`)
-Used for voice activity detection to filter noise and segment speech.
-- **Download**: [silero_vad.onnx (2 MB)](https://github.com/snakers4/silero-vad/raw/master/files/silero_vad.onnx)
+Used for voice activity detection to filter noise and segment speech. **This model is included in the repository.**
 - **Path**: `server/models/silero_vad.onnx`
 
 ## Running the Server
