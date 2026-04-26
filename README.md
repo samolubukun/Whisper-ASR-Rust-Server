@@ -1,4 +1,4 @@
-# Whisper ASR Server
+# Whisper ASR Rust Server
 
 A high-performance WebSocket-based speech-to-text server powered by `whisper-rs` (bindings for whisper.cpp) and Silero VAD.
 
